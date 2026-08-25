@@ -21,7 +21,6 @@ const translations = {
     "news.joined": "Excited to join the School of Artificial Intelligence at Shenzhen University! 🎉",
     "awards.sjtuGraduate": "Outstanding Graduate, Shanghai Jiao Tong University",
     "awards.byd": "BYD Scholarship, Shanghai Jiao Tong University",
-    "awards.national": "National Scholarship, University of Electronic Science and Technology of China",
     "awards.edinburgh": "Master of Science with Distinction, University of Edinburgh",
     "footer": "Copyright 2026 Jiahuan Long. Powered by GitHub Pages."
   },
@@ -47,7 +46,6 @@ const translations = {
     "news.joined": "加入深圳大学人工智能学院！🎉",
     "awards.sjtuGraduate": "上海交通大学优秀毕业生",
     "awards.byd": "上海交通大学比亚迪奖学金",
-    "awards.national": "电子科技大学国家奖学金",
     "awards.edinburgh": "爱丁堡大学理学硕士（Distinction）",
     "footer": "版权所有 © 2026 龙佳欢。由 GitHub Pages 提供支持。"
   }
